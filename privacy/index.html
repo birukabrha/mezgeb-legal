@@ -15,7 +15,7 @@
   </nav>
 
   <h1>Privacy Policy</h1>
-  <p class="meta"><strong>Effective date:</strong> 22 December 2026<br><strong>Developer:</strong> Biruk Abrha<br><strong>Contact:</strong> <a href="mailto:birukabrha@gmail.com">birukabrha@gmail.com</a></p>
+  <p class="meta"><strong>Effective date:</strong> 23 December 2026<br><strong>Developer:</strong> Biruk Abrha<br><strong>Contact:</strong> <a href="mailto:birukabrha@gmail.com">birukabrha@gmail.com</a></p>
 
   <p>Mezgebe (መዝገቤ) is an expense and balance tracker for Android and iPhone. It turns the transaction messages your banks and mobile-money services send you into a record of your spending, income and balances.</p>
   <p><strong>In short:</strong> Mezgebe has no accounts and no server. Your SMS messages and financial records are processed and stored only on your phone. We never receive them, and we never upload, sell or share them, or use them for advertising. The only data that leaves your phone is what Google's advertising service (AdMob) collects to show ads, and the basic connection details that GitHub sees when the app downloads message-format updates. Both are described below.</p>
@@ -60,6 +60,7 @@
   <ul>
     <li>Transactions, accounts, balances, categories, budgets, notes and cash balances you enter</li>
     <li>The original text of recorded SMS and of messages awaiting review</li>
+    <li>For each SMS transaction you delete and each message you dismiss from Needs review: a one-way code made from the message (a hash, not its text) and, for transactions, the bank name, the transaction reference number if there is one, and whether money was spent or received. Mezgebe uses this only to avoid adding the same message again</li>
     <li>Your list of allowed senders and any custom message formats you create</li>
     <li>Settings such as language, reminders and display preferences</li>
     <li>If you turn on the app lock, a salted hash of your PIN. The PIN itself is not stored. Fingerprint and Face ID are handled by your phone's operating system, and Mezgebe never receives your biometric data.</li>
@@ -85,7 +86,7 @@
   <h3>Message-format updates (GitHub)</h3>
   <p>To recognize new bank message formats, Mezgebe downloads an update file from a public GitHub repository about every 12 hours. The download contains only message formats and no personal data. Nothing about you or your messages is sent. Like any website, GitHub can see the IP address and device information of the request. See GitHub's privacy statement: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a></p>
   <h3>Exports and backups you make</h3>
-  <p>When you export a CSV file or a JSON backup, Mezgebe creates the file on your phone and opens your phone's share menu. <strong>The file goes only where you send it</strong>, such as your email, a messaging app or cloud storage. These files contain your financial records and, in the JSON backup, the original SMS text. They are not encrypted, so keep them safe. Once you send a file somewhere, that service's privacy policy applies.</p>
+  <p>When you export a CSV file or a JSON backup, Mezgebe creates the file on your phone and opens your phone's share menu. <strong>The file goes only where you send it</strong>, such as your email, a messaging app or cloud storage. These files contain your financial records and, in the JSON backup, the original SMS text and the record of deleted messages described in section 2. They are not encrypted, so keep them safe. Once you send a file somewhere, that service's privacy policy applies.</p>
   <h3>Notifications</h3>
   <p>Reminders and new-transaction notifications are created on your phone and are not sent through any server. A new-transaction notification may show the amount on your screen. Amounts are left out if you turn on <em>Hide amounts</em> or the app lock.</p>
   <h2>4. What we do not do</h2>
@@ -99,7 +100,7 @@
   <p>Your data stays on your phone for as long as you keep it there. Because we hold no copy, <strong>we cannot recover it</strong> if it is lost, and we have nothing to delete on our side. To delete your data:</p>
   <ul>
     <li><strong>Delete all data:</strong> uninstall Mezgebe, or clear its storage (<em>Android Settings → Apps → Mezgebe → Storage → Clear storage</em>).</li>
-    <li><strong>Delete individual transactions:</strong> delete them in the app.</li>
+    <li><strong>Delete individual transactions:</strong> delete them in the app. For a transaction that came from an SMS, the app keeps the small record described in section 2 so that the message is not added again. Deleting all data removes that record too. Deleting a transaction does not delete the SMS from your phone's inbox.</li>
     <li><strong>Exports:</strong> delete them from wherever you sent them.</li>
   </ul>
   <p>To request deletion of advertising data held by Google, use the options in your Google account or device settings.</p>
